@@ -1,0 +1,32 @@
+{
+  "id": "suku_deathmatch",
+  "name": "SukuDeathmatch",
+  "version": "0.1.0",
+  "author": "suku-mods",
+  "description": "Deathmatch: a race mode where item hits are kills. First to the kill limit wins, or the most kills when time runs out.",
+  "main": "main.gd",
+  "enabled": true,
+  "loader": "0.1.0",
+  "settings": [
+    {
+      "key": "kill_limit",
+      "label": "Kill limit",
+      "type": "range",
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "default": 10,
+      "format": "%d kills"
+    },
+    {
+      "key": "minutes",
+      "label": "Time limit",
+      "type": "range",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 5,
+      "format": "%d min"
+    }
+  ]
+}
